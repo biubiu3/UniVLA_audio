@@ -1,0 +1,18 @@
+{
+  "initial_qpos": [
+    -0.5188760159204787,
+    0.9199788035839638,
+    0.03223164873566554,
+    -1.7877406560427047,
+    0.7553446936494653,
+    2.1210877865096927,
+    -0.29032256965702596,
+    -1.0
+  ],
+  "source_file": "white_bottle/white_bottle_episode_0_20250913_123553.h5",
+  "extraction_info": {
+    "total_frames": 152,
+    "proprio_dimensions": 8,
+    "extracted_frame": 0
+  }
+}
